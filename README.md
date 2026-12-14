@@ -22,7 +22,7 @@
 | Varianta | Rozměr | Technologie | Velikost |
 |---|---|---|---|
 | A – statický | 728 × 90 px | PNG | 36,2 kB |
-| B – animovaný | 300 × 250 px | HTML, CSS, JavaScript | 63,4 kB celkem (HTML 1,3 kB, CSS 4,8 kB, JS 2,1 kB, logo 19,8 kB, font 35,3 kB) |
+| B – animovaný | 300 × 250 px | HTML, CSS, JavaScript | 90,6 kB celkem (HTML 1,3 kB, CSS 31,4 kB – z toho 27 kB maska loga jako data URI, JS 2,1 kB, logo 19,8 kB, font 35,3 kB) |
 
 ### A – statický banner (728 × 90)
 - `banners/static/umyteauto-728x90.png` je výsledný obrázek.
@@ -59,7 +59,7 @@ https://umyteauto.cz/?utm_source=autoblog-demo&utm_medium=display&utm_campaign=v
 - [x] oba bannery jsou klikatelné a otevírají cílovou stránku s UTM v novém panelu
 - [x] animace HTML5 banneru proběhne a CTA pak pulzuje, přehrání znovu po najetí myší funguje
 - [x] v konzoli nejsou žádné chyby
-- [x] maska loga funguje i přes webový server (iframe na stejné doméně)
+- [x] banner funguje přes webový server i po otevření souboru dvojklikem (maska loga je vložená v CSS jako data URI, takže ji prohlížeč neblokuje kvůli CORS)
 - [x] stránka je otestovaná na desktopu (1280 px) i na mobilu (390 px) a reklamy nic nepřekrývají
 - [x] všechny cesty jsou relativní a všechny soubory jsou v projektu
 
