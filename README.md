@@ -22,7 +22,7 @@
 | Varianta | Rozměr | Technologie | Velikost |
 |---|---|---|---|
 | A – statický | 728 × 90 px | PNG | 36,2 kB |
-| B – animovaný | 300 × 250 px | HTML, CSS, JavaScript | 90,6 kB celkem (HTML 1,3 kB, CSS 31,4 kB – z toho 27 kB maska loga jako data URI, JS 2,1 kB, logo 19,8 kB, font 35,3 kB) |
+| B – animovaný | 300 × 250 px | HTML, CSS, JavaScript | 89,9 kB celkem (HTML 1,3 kB, CSS 31,4 kB – z toho 27 kB maska loga jako data URI, JS 2,1 kB, logo 19,8 kB, font 35,3 kB) |
 
 ### A – statický banner (728 × 90)
 - `banners/static/umyteauto-728x90.png` je výsledný obrázek.
